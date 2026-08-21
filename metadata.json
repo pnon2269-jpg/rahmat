@@ -1,0 +1,6 @@
+{
+  "name": "Nusantara EcoVolt - Kampanye Hemat Energi & Green Tech",
+  "description": "Landing page interaktif kampanye Hemat Energi & Green Tech dengan edukasi efisiensi listrik, manfaat energi terbarukan, showcase produk ramah energi, kalkulator penghematan, dan konsultasi gratis AI Eco-Advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
